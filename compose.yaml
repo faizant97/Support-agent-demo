@@ -1,0 +1,3 @@
+include:
+  - ./support-agent/compose.yaml
+  - ./mcp-server/compose.yaml
